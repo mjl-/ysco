@@ -1,4 +1,4 @@
-module github.com/mjl-/ysco
+module xmjl.nl/ysco
 
 go 1.25.0
 

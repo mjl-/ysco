@@ -24,7 +24,7 @@ import (
 
 	"xmjl.nl/sconf"
 
-	"github.com/mjl-/ysco/internal/sumdb"
+	"xmjl.nl/ysco/internal/sumdb"
 )
 
 // Transparency log client for gobuild, for downloading binaries.

@@ -16,7 +16,7 @@ import (
 
 	"golang.org/x/mod/sumdb/note"
 
-	"github.com/mjl-/ysco/internal/sumdb"
+	"xmjl.nl/ysco/internal/sumdb"
 )
 
 type clientOps struct {

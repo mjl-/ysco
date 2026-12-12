@@ -29,7 +29,7 @@ the command to run.
 
 For example, to initialize for application github.com/mjl-/moxtools using an
 ysco binary downloaded from
-https://beta.gobuilds.org/github.com/mjl-/ysco@latest/linux-amd64-latest-stripped/:
+https://beta.gobuilds.org/xmjl.nl/ysco@latest/linux-amd64-latest-stripped/:
 
 	$ ./ysco-v0.1.0-go1.23.3 init github.com/mjl-/moxtools
 	downloading github.com/mjl-/moxtools@v0.0.5/...
