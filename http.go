@@ -19,7 +19,7 @@ import (
 
 	"golang.org/x/mod/semver"
 
-	"github.com/mjl-/sconf"
+	"xmjl.nl/sconf"
 )
 
 //go:embed "favicon.ico"

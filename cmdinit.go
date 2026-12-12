@@ -10,7 +10,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/mjl-/sconf"
+	"xmjl.nl/sconf"
 )
 
 func cmdInit(args []string) {

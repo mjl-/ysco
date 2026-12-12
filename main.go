@@ -22,7 +22,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/mjl-/sconf"
+	"xmjl.nl/sconf"
 
 	"github.com/mjl-/ysco/internal/sumdb"
 )

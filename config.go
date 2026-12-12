@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mjl-/sconf"
+	"xmjl.nl/sconf"
 )
 
 type VersionPolicy string

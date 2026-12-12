@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mjl-/sconf"
+	"xmjl.nl/sconf"
 )
 
 func urlValues(args ...string) url.Values {
